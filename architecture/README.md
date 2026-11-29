@@ -1,6 +1,6 @@
 # Architecture atlas
 
-This gallery contains 16 Archify 3.3.2 architecture diagrams, generated from the pinned commits in `specs/*.json`. Each diagram is a standalone HTML artifact under `diagrams/`. Four source repositories are private; the owner approved publication of their architecture diagrams. Their source references use `local-only` links.
+This gallery contains 16 bilingual pairs of Archify 3.3.2 architecture diagrams, generated from the pinned commits in `specs/*.json` and `../en/architecture/specs/*.json`. Each diagram is a standalone HTML artifact under the corresponding `diagrams/` directory. Four source repositories are private; the owner approved publication of their architecture diagrams. Their source references use `local-only` links.
 
 To regenerate one diagram, clone its repository at the pinned `meta.repository.revision`, then run:
 
