@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "个人网站 · 静态站点结构",
+    "locale": "zh-CN",
+    "output": "nobody0726.github.io.html",
+    "quality_profile": "showcase",
+    "feedback_links": false,
+    "repository": {
+      "url": "https://github.com/nobody0726/nobody0726.github.io.git",
+      "revision": "225600e90faa1dde1132041ccc30ea85966e3939",
+      "link_mode": "web"
+    }
+  },
+  "layout": {
+    "mode": "auto"
+  },
+  "components": [
+    {
+      "id": "n0",
+      "type": "frontend",
+      "label": "中文页面",
+      "sources": [
+        {
+          "path": "index.html",
+          "line": 1,
+          "end_line": 10
+        }
+      ]
+    },
+    {
+      "id": "n1",
+      "type": "frontend",
+      "label": "英文页面",
+      "sources": [
+        {
+          "path": "en/index.html",
+          "line": 1,
+          "end_line": 10
+        }
+      ]
+    },
+    {
+      "id": "n2",
+      "type": "frontend",
+      "label": "样式系统",
+      "sources": [
+        {
+          "path": "styles.css",
+          "line": 1,
+          "end_line": 10
+        }
+      ]
+    },
+    {
+      "id": "n3",
+      "type": "backend",
+      "label": "交互脚本",
+      "sources": [
+        {
+          "path": "script.js",
+          "line": 1,
+          "end_line": 10
+        }
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "from": "n0",
+      "to": "n2"
+    },
+    {
+      "from": "n1",
+      "to": "n2"
+    },
+    {
+      "from": "n2",
+      "to": "n3"
+    }
+  ]
+}

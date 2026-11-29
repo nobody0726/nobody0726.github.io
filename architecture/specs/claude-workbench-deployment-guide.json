@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "Claude 工作台 · 文档方案",
+    "locale": "zh-CN",
+    "output": "claude-workbench-deployment-guide.html",
+    "quality_profile": "showcase",
+    "feedback_links": false,
+    "repository": {
+      "url": "https://github.com/nobody0726/claude-workbench-deployment-guide.git",
+      "revision": "a85ae65d638c379f92ee30efbbd22b1477fb9d05",
+      "link_mode": "local-only"
+    }
+  },
+  "layout": {
+    "mode": "auto"
+  },
+  "components": [
+    {
+      "id": "n0",
+      "type": "external",
+      "label": "安装手册",
+      "sources": [
+        {
+          "path": "docs/INSTALLATION.md",
+          "line": 1,
+          "end_line": 10
+        }
+      ]
+    },
+    {
+      "id": "n1",
+      "type": "security",
+      "label": "安全规范",
+      "sources": [
+        {
+          "path": "docs/SECURITY.md",
+          "line": 1,
+          "end_line": 10
+        }
+      ]
+    },
+    {
+      "id": "n2",
+      "type": "security",
+      "label": "验收清单",
+      "sources": [
+        {
+          "path": "docs/VALIDATION.md",
+          "line": 1,
+          "end_line": 10
+        }
+      ]
+    },
+    {
+      "id": "n3",
+      "type": "backend",
+      "label": "运维指南",
+      "sources": [
+        {
+          "path": "docs/OPERATIONS.md",
+          "line": 1,
+          "end_line": 10
+        }
+      ]
+    },
+    {
+      "id": "n4",
+      "type": "database",
+      "label": "部署记录模板",
+      "sources": [
+        {
+          "path": "templates/deployment-record.example.md",
+          "line": 1,
+          "end_line": 10
+        }
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "from": "n0",
+      "to": "n1"
+    },
+    {
+      "from": "n0",
+      "to": "n2"
+    },
+    {
+      "from": "n2",
+      "to": "n3"
+    },
+    {
+      "from": "n3",
+      "to": "n4"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "VPS Proxy Kit · 配置与部署",
+    "locale": "zh-CN",
+    "output": "vps-proxy-kit.html",
+    "quality_profile": "showcase",
+    "feedback_links": false,
+    "repository": {
+      "url": "https://github.com/nobody0726/vps-proxy-kit.git",
+      "revision": "b941fc373924a0289f0f093d13c91f0a0946cefe",
+      "link_mode": "local-only"
+    }
+  },
+  "layout": {
+    "mode": "auto"
+  },
+  "components": [
+    {
+      "id": "n0",
+      "type": "backend",
+      "label": "安装脚本",
+      "sources": [
+        {
+          "path": "scripts/setup-server.sh",
+          "line": 1,
+          "end_line": 10
+        }
+      ]
+    },
+    {
+      "id": "n1",
+      "type": "frontend",
+      "label": "客户端示例",
+      "sources": [
+        {
+          "path": "configs/client.example.yaml",
+          "line": 1,
+          "end_line": 10
+        }
+      ]
+    },
+    {
+      "id": "n2",
+      "type": "external",
+      "label": "重装手册",
+      "sources": [
+        {
+          "path": "docs/01-重装手册.md",
+          "line": 1,
+          "end_line": 10
+        }
+      ]
+    },
+    {
+      "id": "n3",
+      "type": "external",
+      "label": "换网络说明",
+      "sources": [
+        {
+          "path": "docs/03-换网络说明.md",
+          "line": 1,
+          "end_line": 10
+        }
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "from": "n2",
+      "to": "n0"
+    },
+    {
+      "from": "n0",
+      "to": "n1"
+    },
+    {
+      "from": "n3",
+      "to": "n1"
+    }
+  ]
+}

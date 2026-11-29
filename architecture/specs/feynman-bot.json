@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "Feynman Bot · 本地智能体",
+    "locale": "zh-CN",
+    "output": "feynman-bot.html",
+    "quality_profile": "showcase",
+    "feedback_links": false,
+    "repository": {
+      "url": "https://github.com/nobody0726/feynman-bot.git",
+      "revision": "a1aa9318d97a23102745f47ab70ecde86de71e89",
+      "link_mode": "local-only"
+    }
+  },
+  "layout": {
+    "mode": "auto"
+  },
+  "components": [
+    {
+      "id": "n0",
+      "type": "frontend",
+      "label": "SwiftUI 客户端",
+      "sources": [
+        {
+          "path": "macos/Package.swift",
+          "line": 1,
+          "end_line": 10
+        }
+      ]
+    },
+    {
+      "id": "n1",
+      "type": "frontend",
+      "label": "CLI 入口",
+      "sources": [
+        {
+          "path": "rust/src/main.rs",
+          "line": 1,
+          "end_line": 10
+        }
+      ]
+    },
+    {
+      "id": "n2",
+      "type": "backend",
+      "label": "Rust 服务",
+      "sources": [
+        {
+          "path": "rust/src/rpc.rs",
+          "line": 1,
+          "end_line": 10
+        }
+      ]
+    },
+    {
+      "id": "n3",
+      "type": "backend",
+      "label": "任务引擎",
+      "sources": [
+        {
+          "path": "rust/src/engine.rs",
+          "line": 1,
+          "end_line": 10
+        }
+      ]
+    },
+    {
+      "id": "n4",
+      "type": "cloud",
+      "label": "Responses API 适配",
+      "sources": [
+        {
+          "path": "rust/src/model.rs",
+          "line": 1,
+          "end_line": 10
+        }
+      ]
+    },
+    {
+      "id": "n5",
+      "type": "database",
+      "label": "本地状态",
+      "sources": [
+        {
+          "path": "rust/src/store.rs",
+          "line": 1,
+          "end_line": 10
+        }
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "from": "n0",
+      "to": "n2"
+    },
+    {
+      "from": "n1",
+      "to": "n2"
+    },
+    {
+      "from": "n2",
+      "to": "n3"
+    },
+    {
+      "from": "n3",
+      "to": "n4"
+    },
+    {
+      "from": "n3",
+      "to": "n5"
+    }
+  ]
+}

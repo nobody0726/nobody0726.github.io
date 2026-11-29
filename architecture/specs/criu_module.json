@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "CRIU Module · 检查点与恢复",
+    "locale": "zh-CN",
+    "output": "criu_module.html",
+    "quality_profile": "showcase",
+    "feedback_links": false,
+    "repository": {
+      "url": "https://github.com/nobody0726/criu_module.git",
+      "revision": "ac173a1b8d8e1934ba5e6474c3f348cf1f7bb3f6",
+      "link_mode": "web"
+    }
+  },
+  "layout": {
+    "mode": "auto"
+  },
+  "components": [
+    {
+      "id": "n0",
+      "type": "backend",
+      "label": "内核模块入口",
+      "sources": [
+        {
+          "path": "kernel_module/core/main.c",
+          "line": 1,
+          "end_line": 10
+        }
+      ]
+    },
+    {
+      "id": "n1",
+      "type": "security",
+      "label": "进程冻结",
+      "sources": [
+        {
+          "path": "kernel_module/checkpoint/freeze.c",
+          "line": 1,
+          "end_line": 10
+        }
+      ]
+    },
+    {
+      "id": "n2",
+      "type": "database",
+      "label": "快照写入",
+      "sources": [
+        {
+          "path": "kernel_module/checkpoint/snapshot_writer.c",
+          "line": 1,
+          "end_line": 10
+        }
+      ]
+    },
+    {
+      "id": "n3",
+      "type": "backend",
+      "label": "镜像转换",
+      "sources": [
+        {
+          "path": "userspace/criu-module-convert/main.c",
+          "line": 1,
+          "end_line": 10
+        }
+      ]
+    },
+    {
+      "id": "n4",
+      "type": "backend",
+      "label": "用户态恢复",
+      "sources": [
+        {
+          "path": "userspace/mini-restore/main.c",
+          "line": 1,
+          "end_line": 10
+        }
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "from": "n0",
+      "to": "n1"
+    },
+    {
+      "from": "n1",
+      "to": "n2"
+    },
+    {
+      "from": "n2",
+      "to": "n3"
+    },
+    {
+      "from": "n3",
+      "to": "n4"
+    }
+  ]
+}

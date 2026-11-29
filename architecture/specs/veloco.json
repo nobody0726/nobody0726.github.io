@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "Veloco · C 运行时与 HTTP",
+    "locale": "zh-CN",
+    "output": "veloco.html",
+    "quality_profile": "showcase",
+    "feedback_links": false,
+    "repository": {
+      "url": "https://github.com/nobody0726/veloco.git",
+      "revision": "340d80d4af2c6a8eb378a06efe6a60ffed5f6ed4",
+      "link_mode": "web"
+    }
+  },
+  "layout": {
+    "mode": "auto"
+  },
+  "components": [
+    {
+      "id": "n0",
+      "type": "frontend",
+      "label": "HTTP 服务",
+      "sources": [
+        {
+          "path": "src/http/http_server.c",
+          "line": 1,
+          "end_line": 10
+        }
+      ]
+    },
+    {
+      "id": "n1",
+      "type": "backend",
+      "label": "任务调度",
+      "sources": [
+        {
+          "path": "src/runtime/scheduler.c",
+          "line": 1,
+          "end_line": 10
+        }
+      ]
+    },
+    {
+      "id": "n2",
+      "type": "backend",
+      "label": "Fiber",
+      "sources": [
+        {
+          "path": "src/fiber/fiber.c",
+          "line": 1,
+          "end_line": 10
+        }
+      ]
+    },
+    {
+      "id": "n3",
+      "type": "backend",
+      "label": "异步 I/O",
+      "sources": [
+        {
+          "path": "src/net/backend.c",
+          "line": 1,
+          "end_line": 10
+        }
+      ]
+    },
+    {
+      "id": "n4",
+      "type": "database",
+      "label": "内存分配",
+      "sources": [
+        {
+          "path": "src/memory/valloc.c",
+          "line": 1,
+          "end_line": 10
+        }
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "from": "n0",
+      "to": "n1"
+    },
+    {
+      "from": "n1",
+      "to": "n2"
+    },
+    {
+      "from": "n1",
+      "to": "n3"
+    },
+    {
+      "from": "n1",
+      "to": "n4"
+    }
+  ]
+}
