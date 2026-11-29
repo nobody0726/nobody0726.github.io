@@ -4,7 +4,9 @@ Bilingual, buildless portfolio for GitHub Pages.
 
 - Chinese: `/index.html`
 - English: `/en/index.html`
-- Shared styles and interactions: `/styles.css`, `/script.js`
+- Shared styles and interactions: `/styles.css`, `/sections.css`, `/theme.css`, `/script.js`, `/theme.js`
+- Local-time palette: light from 07:00 to 17:59, dark from 18:00 to 06:59
+- Selected architecture atlas: `/architecture/` and `/en/architecture/`
 - Public URL: `https://nobody0726.github.io/`
 
 ## Local preview

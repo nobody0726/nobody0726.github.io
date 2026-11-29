@@ -1,0 +1,39 @@
+/* Daylight palette: the existing dark design remains the evening palette. */
+html[data-time-theme="light"]{--bg:#f2f6f3;--panel:#fff;--panel2:#e7efeb;--line:#bfd0ca;--text:#18312c;--muted:#4c6961;--lime:#367b37;--cyan:#167c7b;--orange:#9b5c32}
+html[data-time-theme="light"] body{background:var(--bg);color:var(--text)}
+html[data-time-theme="light"] .site-header{background:rgba(242,246,243,.91);border-color:#bfd0ca}
+html[data-time-theme="light"] .mobile-nav{background:#f2f6f3}
+html[data-time-theme="light"] .hero-lead,html[data-time-theme="light"] .intro-body,html[data-time-theme="light"] .project p,html[data-time-theme="light"] .project li,html[data-time-theme="light"] .timeline p,html[data-time-theme="light"] .principles p{color:#3d5b54}
+html[data-time-theme="light"] .hero-footnote,html[data-time-theme="light"] .project h3 span,html[data-time-theme="light"] .timeline h3 span,html[data-time-theme="light"] .section-heading>p:last-child{color:#56746a}
+html[data-time-theme="light"] .signal-strip,html[data-time-theme="light"] .experience-section{background:#e9f1ec}
+html[data-time-theme="light"] .projects-section{background:linear-gradient(180deg,#f2f6f3,#eaf2ec)}
+html[data-time-theme="light"] .project,html[data-time-theme="light"] .archive,html[data-time-theme="light"] .principles article,html[data-time-theme="light"] .education,html[data-time-theme="light"] .skill-card,html[data-time-theme="light"] .lead-card{background:#fff}
+html[data-time-theme="light"] .inline-tags span,html[data-time-theme="light"] .project-stack span{border-color:#aac3b7;color:#315c50}
+html[data-time-theme="light"] .project details summary{color:#23473b}
+html[data-time-theme="light"] .text-link.muted{color:#5b7469}
+html[data-time-theme="light"] .archive-links small,html[data-time-theme="light"] .archive-links span{color:#48675d}
+html[data-time-theme="light"] .badge{color:#316a3d;border-color:#83aa8e}
+html[data-time-theme="light"] .badge.private{color:#8d5637;border-color:#bf967d}
+html[data-time-theme="light"] .timeline article:before{box-shadow:0 0 0 5px #d9e9df}
+html[data-time-theme="light"] .footer{background:#dce9e1}
+html[data-time-theme="light"] .footer-inner{color:#45655b}
+html[data-time-theme="light"] .button-primary{color:#fff}
+html[data-time-theme="light"] .button-primary:hover{background:#286f31}
+html[data-time-theme="light"] .button-ghost{border-color:#8caaa0}
+html[data-time-theme="light"] .hero-art{box-shadow:0 26px 80px #26584b22}
+/* Diagram illustrations stay dark in daylight; contrast is intentional. */
+html[data-time-theme="light"] .contact-section{background:#c9e9b8;color:#183a22}
+html[data-time-theme="light"] .contact-inner .eyebrow,html[data-time-theme="light"] .contact-inner h2 em,html[data-time-theme="light"] .contact-email{color:#315d36}
+html[data-time-theme="light"] .button-outline-light{color:#1b3d25}
+html[data-time-theme="light"] .top{border-color:var(--line)}
+html[data-time-theme="light"] .card{background:linear-gradient(155deg,#fff,#edf5f0);border-color:var(--line)}
+html[data-time-theme="light"] .card.top-card{background:radial-gradient(circle at 80% 30%,#a8d8c3a6,transparent 42%),linear-gradient(135deg,#e7f3eb,#fff)}
+html[data-time-theme="light"] .card p,html[data-time-theme="light"] .list-head p,html[data-time-theme="light"] .note,html[data-time-theme="light"] .hero p:not(.eyebrow){color:#4c6961}
+html[data-time-theme="light"] .badge{color:#315c50}
+html[data-time-theme="light"] .footer{background:transparent}
+html[data-time-theme="light"] .skill-card p,html[data-time-theme="light"] .lead-card p{color:#48675d}
+html[data-time-theme="light"] .skills-section{background:#edf4ef}
+html[data-time-theme="light"] .leadership-section{background:#e7f0e9}
+@media(prefers-reduced-motion:no-preference){body,.site-header,.project,.skill-card,.lead-card,.card{transition:background-color .7s,color .7s,border-color .7s}}
+html[data-time-theme="light"] .art-center strong,html[data-time-theme="light"] .art-node strong{color:#e8f0ed}
+html[data-time-theme="light"] .art-center-kicker,html[data-time-theme="light"] .art-node>span{color:#b7f66b}

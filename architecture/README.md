@@ -1,11 +1,11 @@
 # Architecture atlas
 
-This gallery contains 16 bilingual pairs of Archify 3.3.2 architecture diagrams, generated from the pinned commits in `specs/*.json` and `../en/architecture/specs/*.json`. Each diagram is a standalone HTML artifact under the corresponding `diagrams/` directory. Four source repositories are private; the owner approved publication of their architecture diagrams. Their source references use `local-only` links.
+This public gallery has six selected repositories, each with Chinese and English Archify 3.3.2 diagrams. Ten of the source repositories are intentionally omitted from the portfolio as requested; the remaining set includes one private repository whose architecture diagram may be public.
 
-To regenerate one diagram, clone its repository at the pinned `meta.repository.revision`, then run:
+Specs are in `specs/` and `../en/architecture/specs/`. Each spec pins a 40-character repository commit and source references. Regenerate a diagram from a checkout at that commit with:
 
 ```sh
 node path/to/archify/bin/archify.mjs finalize architecture specs/REPO.json diagrams/REPO.html --repo-root path/to/REPO --quality showcase --json
 ```
 
-The diagram is a scoped view, not an assertion that every documented plan has been implemented. `mygodis` currently has only a README, so its view has one node. Forks are labeled in the gallery.
+After regeneration, run `python3 architecture/apply-time-theme.py` from the site root to restore the time-based theme bootstrap. The diagrams are scoped views of the pinned source, not an inventory of every module.
