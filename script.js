@@ -15,12 +15,11 @@
     toggle.setAttribute('aria-expanded', String(open));
     toggle.setAttribute('aria-label', open ? (document.documentElement.lang.startsWith('zh') ? '关闭菜单' : 'Close menu') : (document.documentElement.lang.startsWith('zh') ? '打开菜单' : 'Open menu'));
   });
-  menu?.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { menu.classList.remove('open'); toggle.setAttribute('aria-expanded', 'false'); }));
-
-  const observer = 'IntersectionObserver' in window ? new IntersectionObserver((entries) => {
-    entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('is-visible'); observer.unobserve(entry.target); } });
-  }, { threshold: .08 }) : null;
-  document.querySelectorAll('.reveal').forEach(el => observer ? observer.observe(el) : el.classList.add('is-visible'));
+  menu?.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    menu.classList.remove('open');
+    toggle.setAttribute('aria-expanded', 'false');
+    toggle.setAttribute('aria-label', document.documentElement.lang.startsWith('zh') ? '打开菜单' : 'Open menu');
+  }));
 
   const copy = document.querySelector('[data-copy-email]');
   copy?.addEventListener('click', async () => {
